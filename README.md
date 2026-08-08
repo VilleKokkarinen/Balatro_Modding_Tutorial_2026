@@ -1,2 +1,0 @@
-# Balatro_Modding_Tutorial_2026
-Balatro_Modding_Tutorial_2026
